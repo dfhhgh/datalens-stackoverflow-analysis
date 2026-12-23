@@ -1,0 +1,11 @@
+streamlit>=1.50
+pandas>=2.0
+numpy
+plotly>=5.20,<6
+scikit-learn
+scipy
+openpyxl
+reportlab
+kaleido==0.1.0.post1; sys_platform == "win32"
+kaleido==0.2.1; sys_platform != "win32"
+xlrd>=2.0
